@@ -198,8 +198,8 @@ importers:
         specifier: 12.0.0
         version: 12.0.0(@aws-sdk/credential-provider-web-identity@3.973.2)(astro@7.3.8(@types/node@24.13.1)(@vercel/functions@3.12.0(@aws-sdk/credential-provider-web-identity@3.973.2))(yaml@2.9.1))
       '@aws-sdk/client-ses':
-        specifier: 3.1193.0
-        version: 3.1193.0
+        specifier: 3.1194.0
+        version: 3.1194.0
       '@fontsource-variable/ibm-plex-sans':
         specifier: 5.3.1
         version: 5.3.1
@@ -406,8 +406,8 @@ packages:
     peerDependencies:
       astro: ^7.0.0
 
-  '@aws-sdk/client-ses@3.1193.0':
-    resolution: {integrity: sha512-llREFaIkBbtHLpz0GZiMbo72f6Dk5/4/oCHzntowWA/wvcdGg1syVsVjw1Z13ybdYLCSytI3fONHj9gd3tbeWQ==}
+  '@aws-sdk/client-ses@3.1194.0':
+    resolution: {integrity: sha512-efIAJEE5urMXpaQGKiumTSu2LDJ6eby/53A5D63pE90NdVn4ednaV/idErwYvY3R8u2ULrPhWL5qVh3JI9mVFQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -2310,7 +2310,7 @@ snapshots:
       - vue-router
       - ws
 
-  '@aws-sdk/client-ses@3.1193.0':
+  '@aws-sdk/client-ses@3.1194.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
