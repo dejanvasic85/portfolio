@@ -24,7 +24,7 @@
 		"@fontsource-variable/ibm-plex-sans": "5.3.1",
 		"@fontsource/ibm-plex-mono": "5.3.2",
 		"astro": "7.3.8",
-		"shiki": "4.6.1"
+		"shiki": "4.6.2"
 	},
 	"devDependencies": {
 		"@playwright/test": "1.66.1",
