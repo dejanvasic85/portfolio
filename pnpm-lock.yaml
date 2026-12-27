@@ -204,8 +204,8 @@ importers:
         specifier: 6.0.0
         version: 6.0.0
       '@fontsource/ibm-plex-mono':
-        specifier: 5.3.2
-        version: 5.3.2
+        specifier: 6.0.0
+        version: 6.0.0
       astro:
         specifier: 7.3.8
         version: 7.3.8(@types/node@24.13.1)(@vercel/functions@3.12.0(@aws-sdk/credential-provider-web-identity@3.973.2))(yaml@2.9.1)
@@ -558,8 +558,8 @@ packages:
   '@fontsource-variable/ibm-plex-sans@6.0.0':
     resolution: {integrity: sha512-XuTi4BvcZcSWqGz2nnmUUPUrX86DooWbYVTQ5118aBZ5EesQe+tzPw0si2eKUcDnzDtATSltPiwnAVYzj/RGXQ==}
 
-  '@fontsource/ibm-plex-mono@5.3.2':
-    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
+  '@fontsource/ibm-plex-mono@6.0.0':
+    resolution: {integrity: sha512-tx9ksbWJzCJLroqro+mscU1O82pkhY1EnMmzToY6GPJ+wmVPYiQfgykYzzk/XX59PP0PexpbpDZANHbidMAsQw==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2544,7 +2544,7 @@ snapshots:
 
   '@fontsource-variable/ibm-plex-sans@6.0.0': {}
 
-  '@fontsource/ibm-plex-mono@5.3.2': {}
+  '@fontsource/ibm-plex-mono@6.0.0': {}
 
   '@img/colour@1.1.0':
     optional: true
